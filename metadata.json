@@ -1,0 +1,5 @@
+{
+  "name": "BlogSpace",
+  "description": "BlogSpace is a modern content management system where users can create, publish, and manage blog posts. The platform includes AI-powered content generation, user authentication, category management, and comment sections.",
+  "requestFramePermissions": []
+}
